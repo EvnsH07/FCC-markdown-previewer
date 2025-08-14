@@ -1,0 +1,64 @@
+:root {
+  --body-bg: rgb(57, 62, 70);
+  --editor-bg: rgb(238, 238, 238);
+  --preview-bg: rgb(146, 154, 171);
+  --primary: rgb(247, 247, 247);
+}
+
+
+div.container {
+  max-width: 1920px;
+  min-width: 480px;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  background-color: var(--body-bg);
+}
+
+div.editor-container,
+div.preview-container {
+  width: 100%;
+  height: 100%;
+  padding: 16px;
+}
+
+textarea#editor,
+div#preview {
+  width: 100%;
+  height: 92.5%;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: large;
+}
+
+.title {
+  margin-bottom: 8px;
+  color: var(--primary);
+}
+
+textarea#editor {
+  background-color: var(--editor-bg);
+}
+
+div#preview {
+  background-color: var(--preview-bg);
+  overflow: auto;
+}
+
+div#preview > table {
+  border: solid black 1px;
+  border-collapse: collapse;
+}
+
+th,td {
+  border: 1px solid black;
+}
+
+img {
+  width: 160px;
+}
+
+li {
+  list-style-position: inside;
+}
+
